@@ -1,0 +1,3 @@
+- insert:
+    - id: sichuan-mahjong
+      name: '@local/sichuan-mahjong'

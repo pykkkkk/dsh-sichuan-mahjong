@@ -1,0 +1,76 @@
+{
+  "name": "@local/sichuan-mahjong",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Play Sichuan mahjong (blood battle) against three model or scripted opponents inside the DSH Web GUI.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pykkkkk/dsh-sichuan-majiang.git"
+  },
+  "homepage": "https://github.com/pykkkkk/dsh-sichuan-majiang#readme",
+  "bugs": {
+    "url": "https://github.com/pykkkkk/dsh-sichuan-majiang/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-bundle",
+    "mahjong",
+    "game"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "rules",
+    "locale/*.json",
+    "docs/banner.png",
+    "docs/banner.svg",
+    "docs/DETAIL.md",
+    "docs/DETAIL.zh.md",
+    "docs/faces.png",
+    "docs/preview.svg",
+    "docs/river-layout.png",
+    "docs/ui-overview.png",
+    "assets",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0",
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-client-ui-conversation": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-client-ui-conversation": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "typecheck": "node --check index.js && node --check client.js",
+    "pack": "npm pack --dry-run"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}

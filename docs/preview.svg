@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="A mahjong table: three opponents' face-down hands at the top, and a row of bamboo, dots and character tiles along the bottom.">
+  <rect width="640" height="300" fill="#0e4632"/>
+  <rect x="28" y="24" width="584" height="252" rx="18" fill="#12573d"/>
+  <rect x="28" y="24" width="584" height="252" rx="18" fill="none" stroke="#1d6b4c" stroke-width="2"/>
+
+  <g fill="#e7e0cd" stroke="#0b3627" stroke-width="1.2">
+    <rect x="196" y="48" width="26" height="36" rx="4"/>
+    <rect x="226" y="48" width="26" height="36" rx="4"/>
+    <rect x="256" y="48" width="26" height="36" rx="4"/>
+    <rect x="286" y="48" width="26" height="36" rx="4"/>
+    <rect x="316" y="48" width="26" height="36" rx="4"/>
+    <rect x="346" y="48" width="26" height="36" rx="4"/>
+    <rect x="376" y="48" width="26" height="36" rx="4"/>
+    <rect x="406" y="48" width="26" height="36" rx="4"/>
+  </g>
+  <g fill="#0d3f2e" opacity="0.55">
+    <rect x="202" y="55" width="14" height="22" rx="3"/>
+    <rect x="232" y="55" width="14" height="22" rx="3"/>
+    <rect x="262" y="55" width="14" height="22" rx="3"/>
+    <rect x="292" y="55" width="14" height="22" rx="3"/>
+    <rect x="322" y="55" width="14" height="22" rx="3"/>
+    <rect x="352" y="55" width="14" height="22" rx="3"/>
+    <rect x="382" y="55" width="14" height="22" rx="3"/>
+    <rect x="412" y="55" width="14" height="22" rx="3"/>
+  </g>
+
+  <g fill="#f8f3e6" stroke="#b8ad93" stroke-width="1.4">
+    <rect x="120" y="176" width="52" height="72" rx="7"/>
+    <rect x="180" y="176" width="52" height="72" rx="7"/>
+    <rect x="240" y="176" width="52" height="72" rx="7"/>
+    <rect x="300" y="176" width="52" height="72" rx="7"/>
+    <rect x="360" y="176" width="52" height="72" rx="7"/>
+    <rect x="420" y="176" width="52" height="72" rx="7"/>
+  </g>
+
+  <g fill="#1f6f5c">
+    <rect x="141" y="192" width="10" height="40" rx="5"/>
+    <rect x="201" y="192" width="10" height="40" rx="5"/>
+    <rect x="213" y="192" width="10" height="40" rx="5"/>
+    <circle cx="260" cy="200" r="6"/>
+    <circle cx="276" cy="200" r="6"/>
+    <circle cx="260" cy="216" r="6"/>
+    <circle cx="276" cy="216" r="6"/>
+    <circle cx="268" cy="232" r="6"/>
+    <rect x="315" y="192" width="10" height="18" rx="5"/>
+    <rect x="327" y="192" width="10" height="18" rx="5"/>
+    <rect x="339" y="192" width="10" height="18" rx="5"/>
+    <rect x="315" y="218" width="10" height="18" rx="5"/>
+    <rect x="327" y="218" width="10" height="18" rx="5"/>
+    <rect x="339" y="218" width="10" height="18" rx="5"/>
+    <circle cx="386" cy="200" r="6"/>
+    <circle cx="410" cy="200" r="6"/>
+    <circle cx="398" cy="212" r="6"/>
+    <circle cx="386" cy="224" r="6"/>
+    <circle cx="410" cy="224" r="6"/>
+  </g>
+  <g fill="#b3261e">
+    <rect x="426" y="196" width="5" height="20" rx="2.5"/>
+    <rect x="436" y="196" width="5" height="20" rx="2.5"/>
+    <rect x="446" y="196" width="5" height="20" rx="2.5"/>
+    <rect x="456" y="196" width="5" height="20" rx="2.5"/>
+    <rect x="426" y="222" width="5" height="20" rx="2.5"/>
+    <rect x="436" y="222" width="5" height="20" rx="2.5"/>
+    <rect x="446" y="222" width="5" height="20" rx="2.5"/>
+    <rect x="456" y="222" width="5" height="20" rx="2.5"/>
+  </g>
+
+  <g fill="#0a3527">
+    <rect x="120" y="120" width="52" height="14" rx="4"/>
+    <rect x="180" y="120" width="52" height="14" rx="4"/>
+    <rect x="240" y="120" width="52" height="14" rx="4"/>
+    <rect x="300" y="120" width="52" height="14" rx="4"/>
+    <rect x="360" y="120" width="52" height="14" rx="4"/>
+    <rect x="420" y="120" width="52" height="14" rx="4"/>
+    <rect x="480" y="120" width="52" height="14" rx="4"/>
+  </g>
+</svg>

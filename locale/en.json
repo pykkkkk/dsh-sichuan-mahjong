@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Sichuan Mahjong",
+    "description": "Play Sichuan mahjong (blood battle, 108 tiles, no honors) against three opponents: by default Li Yaomei, Uncle Wang and Glasses Zhang are all driven by deepseek-flash through the plugin's Host half, each seeing only its own hand and the public table. The gear in the title bar sets each seat separately — scripted local AI, or one of the off / low / high / max model tiers with a 10 / 12 / 20 / 30 s wait before the missing-suit fallback. Open the table with the Mahjong button at the left of the composer tool row: gold-framed teal table, the wall count at the top left, a central compass whose needle points at the seat to act (a countdown while it thinks), the four discard rivers hugging that compass, and the discard log at the top right. The window can be dragged and no scrim covers the app; closing it pauses the round.",
+    "detail": "docs/DETAIL.md"
+  }
+}
