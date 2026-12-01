@@ -6,7 +6,7 @@
  * tokens; the table lives only in this page.
  */
 window.__ModuleLoader__.load({
-  id: '@local/sichuan-mahjong',
+  id: '@pykkkkk/dsh-sichuan-mahjong',
   factory(require) {
     const React = require('react');
     const h = React.createElement;

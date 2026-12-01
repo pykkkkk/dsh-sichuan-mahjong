@@ -1,7 +1,10 @@
 {
-  "name": "@local/sichuan-mahjong",
+  "name": "@pykkkkk/dsh-sichuan-mahjong",
   "version": "1.0.0",
-  "private": true,
+  "private": false,
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Play Sichuan mahjong (blood battle) against three model or scripted opponents inside the DSH Web GUI.",
   "repository": {
     "type": "git",

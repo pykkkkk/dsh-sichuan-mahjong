@@ -76,7 +76,7 @@ Rendered from the plugin's **real stylesheet and real tile faces** (an illustrat
 **Steps**
 
 1. Open **Plugins → Add plugin** in DSH.
-2. Pick this repository's root directory (the level that contains `package.json`).
+2. Pick this repository's root directory (the level that contains `package.json`). The package name is `@pykkkkk/dsh-sichuan-mahjong`.
 3. DSH links that directory into the current profile as a local path; it takes effect immediately.
 4. A **Mahjong** button appears at the left of the composer toolbar — you are done.
 
