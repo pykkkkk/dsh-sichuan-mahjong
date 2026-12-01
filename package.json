@@ -8,11 +8,11 @@
   "description": "Play Sichuan mahjong (blood battle) against three model or scripted opponents inside the DSH Web GUI.",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/pykkkkk/dsh-sichuan-majiang.git"
+    "url": "git+https://github.com/pykkkkk/dsh-sichuan-mahjong.git"
   },
-  "homepage": "https://github.com/pykkkkk/dsh-sichuan-majiang#readme",
+  "homepage": "https://github.com/pykkkkk/dsh-sichuan-mahjong#readme",
   "bugs": {
-    "url": "https://github.com/pykkkkk/dsh-sichuan-majiang/issues"
+    "url": "https://github.com/pykkkkk/dsh-sichuan-mahjong/issues"
   },
   "keywords": [
     "dsh",
