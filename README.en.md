@@ -10,7 +10,7 @@
 
 English · [简体中文](README.md)
 
-![Sichuan Mahjong banner: a gold-framed teal table, a large gold title and a start button on the left, a compass and the 1-dot, 8-bamboo and 9-character tiles on the right](docs/banner.png)
+![Sichuan Mahjong banner: a gold-framed teal table, a large gold title and a start button on the left, a compass and the 9-character, 8-bamboo and 5-dot tiles on the right](docs/banner.png)
 
 ## What it is
 
