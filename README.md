@@ -4,7 +4,6 @@
 
 [![version](https://img.shields.io/badge/version-1.0.0-blue)](CHANGELOG.md)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![platform](https://img.shields.io/badge/platform-DSH%20Web%20GUI-lightgrey)](https://github.com/deepseek-ai/deepseek-harness)
 [![dsh](https://img.shields.io/badge/dsh-0.2.2--rc.5-informational)](package.json)
 [![node](https://img.shields.io/badge/node-%3E%3D20-brightgreen)](package.json)
 
